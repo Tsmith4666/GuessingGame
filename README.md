@@ -39,3 +39,16 @@ A menu-driven number guessing game written in Python. It started as a class assi
 1. Install Python 3.
 2. Download or clone this repository.
 3. In a terminal, go to the project folder and run:
+
+
+No extra libraries are needed. The game uses only Python's standard library.
+
+## Saved data
+
+Number Masters saves your statistics and leaderboard in `number_masters_stats.json`, created in the same folder the first time you finish a game. Delete that file to reset your stats.
+
+## Concepts practiced
+Functions, loops, conditionals, input validation, exception handling (`try/except`), lists, dictionaries, reading and writing JSON files, and sorting with lambda functions.
+
+## Author
+Tracey Smith
